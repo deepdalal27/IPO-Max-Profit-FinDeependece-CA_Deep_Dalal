@@ -1,18 +1,18 @@
 {
  "source": "https://www.ipopremium.in/",
- "updated": "2026-12-20T23:59:54+00:00",
+ "updated": "2026-12-21T04:02:10+00:00",
  "ipos": [
   {
    "src": 1489,
-   "name": "Transline Technologies Ltd. (Mainboard)",
-   "exch": "Tentative Price &amp; Lot",
+   "name": "Transline Technologies Ltd.",
+   "exch": "Mainboard",
    "status": "upcoming",
-   "priceLow": 265.0,
-   "priceHigh": 280.0,
+   "priceLow": 252.0,
+   "priceHigh": 265.0,
    "lot": 53,
-   "gmp": 0.0,
-   "gmpPct": 0.0,
-   "issueCr": 453.0,
+   "gmp": 283.0,
+   "gmpPct": 106.79,
+   "issueCr": 429.07,
    "open": "2026-12-28",
    "close": "2026-12-30",
    "allot": "2026-12-31",
@@ -154,7 +154,7 @@
    "qibCr": "",
    "mfCr": "",
    "subsSrc": "Chittorgarh",
-   "subsAt": "18-Dec-2026 17:08"
+   "subsAt": "21-Dec-2026 09:07"
   },
   {
    "src": 1486,
@@ -196,7 +196,7 @@
    "qibCr": "",
    "mfCr": "",
    "subsSrc": "Chittorgarh",
-   "subsAt": "18-Dec-2026 17:05"
+   "subsAt": "21-Dec-2026 09:28"
   },
   {
    "src": 1485,
@@ -206,8 +206,8 @@
    "priceLow": 145.0,
    "priceHigh": 153.0,
    "lot": 90,
-   "gmp": 159.0,
-   "gmpPct": 103.92,
+   "gmp": 159.5,
+   "gmpPct": 104.25,
    "issueCr": 293.02,
    "open": "2026-12-17",
    "close": "2026-12-21",
@@ -217,7 +217,7 @@
    "qibCr": "",
    "mfCr": "",
    "subsSrc": "Chittorgarh",
-   "subsAt": "18-Dec-2026 17:07"
+   "subsAt": "21-Dec-2026 09:29"
   },
   {
    "src": 1488,
@@ -238,7 +238,7 @@
    "qibCr": "",
    "mfCr": "",
    "subsSrc": "Chittorgarh",
-   "subsAt": "18-Dec-2026 17:55"
+   "subsAt": "21-Dec-2026 09:29"
   },
   {
    "src": 1450,
@@ -259,7 +259,7 @@
    "qibCr": "",
    "mfCr": "",
    "subsSrc": "Chittorgarh",
-   "subsAt": "18-Dec-2026 17:07"
+   "subsAt": "21-Dec-2026 09:29"
   },
   {
    "src": 1484,
@@ -280,7 +280,7 @@
    "qibCr": "",
    "mfCr": "",
    "subsSrc": "Chittorgarh",
-   "subsAt": "18-Dec-2026 17:07"
+   "subsAt": "21-Dec-2026 09:28"
   },
   {
    "src": 1475,
@@ -301,7 +301,7 @@
    "qibCr": "",
    "mfCr": "",
    "subsSrc": "Chittorgarh",
-   "subsAt": "18-Dec-2026 17:07"
+   "subsAt": "21-Dec-2026 09:03"
   },
   {
    "src": 1476,
